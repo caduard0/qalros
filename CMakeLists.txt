@@ -1,0 +1,8 @@
+set(PROJECT_NAME qalros)
+
+cmake_minimum_required(VERSION 3.10 FATAL_ERROR)
+project(${PROJECT_NAME} VERSION 0.1 LANGUAGES CXX)
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+add_subdirectory("${PROJECT_SOURCE_DIR}/libs")
